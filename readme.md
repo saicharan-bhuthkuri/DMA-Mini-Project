@@ -248,7 +248,7 @@ This project is submitted under the MIT License as part of the Bachelor of Techn
 
 ##  Links
 - **GitHub Repository**: [fayaz-modz/dma_rag](https://github.com/fayaz-modz/dma2.git)
-- **Alternative Repository**: [saicharan-bhuthkuri/dma_rag](https://github.com/saicharan-bhuthkuri/dma2.git)
+- **Alternative Repository**: [saicharan-bhuthkuri/dma_rag](https://github.com/saicharan-bhuthkuri/DMA-Mini-Project.git)
 
 ---
 
